@@ -6,3 +6,5 @@ if __name__ == "__main__":
     text = input("Enter text: ")
     print("Reversed:", reverse_string(text))
     print('hi varun')
+    print('hi, welcome all ')
+    print('this is my first')

@@ -5,3 +5,4 @@ def reverse_string(s: str) -> str:
 if __name__ == "__main__":
     text = input("Enter text: ")
     print("Reversed:", reverse_string(text))
+    print('hi varun')
